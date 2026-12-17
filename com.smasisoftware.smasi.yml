@@ -23,15 +23,20 @@ modules:
       - install -Dm644 com.smasisoftware.smasi.metainfo.xml /app/share/metainfo/com.smasisoftware.smasi.metainfo.xml
     sources:
       - type: archive
-        url: https://github.com/2S-Software/smasi-download/releases/download/v8.7.0/smasi-8.7.0-linux-x64.tar.gz
-        sha256: 215e9999ede022455c920f12d0fcf96cb4b83d45b1ba9ff0a804394420b86672
+        url: https://github.com/2S-Software/smasi-download/releases/download/v8.7.1/smasi-8.7.1-linux-x64.tar.gz
+        sha256: 66f93152e7cb32fb37ffc89552bede7aae2e3b9939a1ad6af2149a918e644771
         only-arches:
           - x86_64
+      - type: archive
+        only-arches:
+          - aarch64
+        url: https://github.com/2S-Software/smasi-download/releases/download/v8.7.1/smasi-8.7.1-linux-arm64.tar.gz
+        sha256: 2489db9ac5307a7321a47ccb0a30ae7aa7f32b92b7a4892cc93a47cf9151f038
       - type: file
-        url: https://raw.githubusercontent.com/2S-Software/smasi-download/20cbbe8efd9dc4b1d686c34bbcfa38df32d4f6c5/linux/package/com.smasisoftware.smasi.desktop
+        url: https://raw.githubusercontent.com/2S-Software/smasi-download/91d80e35970c8ca0ec8ca15459cef833c2351f37/linux/package/com.smasisoftware.smasi.desktop
         sha256: eacf1211aa5cb11ec4a8e8b5d01d8e00f0c1701ec69b1fc0a52c26725e229878
       - type: file
-        url: https://raw.githubusercontent.com/2S-Software/smasi-download/20cbbe8efd9dc4b1d686c34bbcfa38df32d4f6c5/linux/package/com.smasisoftware.smasi.metainfo.xml
-        sha256: e886a42ba91ecb792dbfd088934eda63e6cf79626f51f98fdb162dd3c1961da8
+        url: https://raw.githubusercontent.com/2S-Software/smasi-download/91d80e35970c8ca0ec8ca15459cef833c2351f37/linux/package/com.smasisoftware.smasi.metainfo.xml
+        sha256: 214a416656b768b61a9a721bc6c70b2b0d6f248ed25e2b4a66830388b2084231
       - type: file
         path: icon.png
